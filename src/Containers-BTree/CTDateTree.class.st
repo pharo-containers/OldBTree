@@ -9,8 +9,8 @@ Class {
 		'endTimes',
 		'events'
 	],
-	#category : 'Collections-BTree',
-	#package : 'Collections-BTree'
+	#category : 'Containers-BTree',
+	#package : 'Containers-BTree'
 }
 
 { #category : 'accessing' }

@@ -5,8 +5,8 @@ Class {
 		'root',
 		'emptyValue'
 	],
-	#category : 'Collections-BTree',
-	#package : 'Collections-BTree'
+	#category : 'Containers-BTree',
+	#package : 'Containers-BTree'
 }
 
 { #category : 'accessing' }

@@ -10,8 +10,8 @@ Class {
 		'threeWeeks',
 		'timespans'
 	],
-	#category : 'Collections-BTree-Tests',
-	#package : 'Collections-BTree-Tests'
+	#category : 'Containers-BTree-Tests',
+	#package : 'Containers-BTree-Tests'
 }
 
 { #category : 'running' }

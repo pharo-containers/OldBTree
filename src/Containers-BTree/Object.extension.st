@@ -1,6 +1,6 @@
 Extension { #name : 'Object' }
 
-{ #category : '*collections-btree' }
+{ #category : '*Containers-BTree' }
 Object >> isTreeSet [
 	^ false
 ]

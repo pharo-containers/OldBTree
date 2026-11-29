@@ -1,8 +1,8 @@
 Class {
 	#name : 'CTBTreeTest',
 	#superclass : 'TestCase',
-	#category : 'Collections-BTree-Tests',
-	#package : 'Collections-BTree-Tests'
+	#category : 'Containers-BTree-Tests',
+	#package : 'Containers-BTree-Tests'
 }
 
 { #category : 'asserting' }

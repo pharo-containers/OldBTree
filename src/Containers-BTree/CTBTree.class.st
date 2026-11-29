@@ -4,8 +4,8 @@ Class {
 	#instVars : [
 		'root'
 	],
-	#category : 'Collections-BTree',
-	#package : 'Collections-BTree'
+	#category : 'Containers-BTree',
+	#package : 'Containers-BTree'
 }
 
 { #category : 'as yet unclassified' }

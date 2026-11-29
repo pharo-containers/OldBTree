@@ -1,4 +1,7 @@
 # BTree
+
+> **This repository is archived.** The cleaned project is [pharo-containers/Containers-BTree](https://github.com/pharo-containers/Containers-BTree) (baseline `ContainersBTree`, packages `Containers-BTree*`). This repository keeps the history and the `v1.0.0` snapshot.
+
 BTree implementation imported from SqueakSource
 The current repository is waiting for getting cleaned and prepared for inclusion in containers. 
 
